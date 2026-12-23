@@ -44,6 +44,14 @@ Build the solution.
 
 Run the console application.
 
+Important Note – Login Credentials
+
+When you run the project, a login screen will appear. Use the following credentials to log in:
+
+Username: User1
+
+Password: 1234
+
 👨‍💻 Author
 
 Ghaith Khaled Shamma
